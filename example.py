@@ -11,12 +11,7 @@ df = pd.read_csv("spam.csv")
 X = df['message']
 y = df['label']
 
-# Inspect basic dataset structure and distribution
-print(df.head())
-print(f"\nTotal messages: {len(df)}")
-print(f"Class distribution:\n{df['label'].value_counts()}")
 
-# Split dataset into training (80%) and testing (20%)
 # Ensures the model is evaluated on unseen messages
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
